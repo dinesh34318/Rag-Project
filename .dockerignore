@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.sqlite3
+*.log
+*.pot
+*.mo
+.DS_Store
+.env
+temp/
+uploads/
